@@ -1,3 +1,6 @@
+# Overview
+The DocTemplateWizard utility generates documents from a template and a set of questions asked of the user.
+
 # Use Cases
 The following are use cases to consider when selecting an architecture:
 - Ability to run local on a PC (single user)
